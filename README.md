@@ -1,5 +1,13 @@
 # 🧬 Project Acritarch — Agent-First Docs & MCP Gateway
 
+<!-- github-badges:start -->
+[![Stars](https://img.shields.io/github/stars/rttss-sahil/project-acritarch?style=flat-square&logo=github)](https://github.com/rttss-sahil/project-acritarch/stargazers) [![Forks](https://img.shields.io/github/forks/rttss-sahil/project-acritarch?style=flat-square&logo=github)](https://github.com/rttss-sahil/project-acritarch/network/members) [![Watchers](https://img.shields.io/github/watchers/rttss-sahil/project-acritarch?style=flat-square&logo=github)](https://github.com/rttss-sahil/project-acritarch/watchers) [![Issues](https://img.shields.io/github/issues/rttss-sahil/project-acritarch?style=flat-square)](https://github.com/rttss-sahil/project-acritarch/issues) [![Pull Requests](https://img.shields.io/github/issues-pr/rttss-sahil/project-acritarch?style=flat-square)](https://github.com/rttss-sahil/project-acritarch/pulls) [![Contributors](https://img.shields.io/github/contributors/rttss-sahil/project-acritarch?style=flat-square)](https://github.com/rttss-sahil/project-acritarch/graphs/contributors)
+
+[![Last Commit](https://img.shields.io/github/last-commit/rttss-sahil/project-acritarch?style=flat-square)](https://github.com/rttss-sahil/project-acritarch/commits) [![Commit Activity](https://img.shields.io/github/commit-activity/m/rttss-sahil/project-acritarch?style=flat-square)](https://github.com/rttss-sahil/project-acritarch/pulse) [![Top Language](https://img.shields.io/github/languages/top/rttss-sahil/project-acritarch?style=flat-square)](https://github.com/rttss-sahil/project-acritarch) [![Repo Size](https://img.shields.io/github/repo-size/rttss-sahil/project-acritarch?style=flat-square)](https://github.com/rttss-sahil/project-acritarch) [![License](https://img.shields.io/github/license/rttss-sahil/project-acritarch?style=flat-square)](https://github.com/rttss-sahil/project-acritarch) [![Release](https://img.shields.io/github/v/release/rttss-sahil/project-acritarch?include_prereleases&style=flat-square)](https://github.com/rttss-sahil/project-acritarch/releases) [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](https://github.com/rttss-sahil/project-acritarch/pulls) [![Upstream](https://img.shields.io/badge/Upstream-InforttsOrg%2Fproject-acritarch-blue?style=flat-square&logo=github)](https://github.com/InforttsOrg/project-acritarch)
+
+[![CI: Ci](https://github.com/rttss-sahil/project-acritarch/actions/workflows/ci.yml/badge.svg)](https://github.com/rttss-sahil/project-acritarch/actions/workflows/ci.yml)
+<!-- github-badges:end -->
+
 > **Status:** Scaffolding & Requirements Layer Complete
 > **Operational Domain:** `docs.infortts.com`
 > **Private Container Network Port:** `8035`
@@ -50,3 +58,27 @@ To verify Markdown parsing, run JSON-RPC schema tests, and auto-bump the semanti
 ```bash
 ./validate-release.sh
 ```
+
+<!-- github-insights:start -->
+
+---
+
+## Star History
+
+<a href="https://star-history.com/#rttss-sahil/project-acritarch&Date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=rttss-sahil/project-acritarch&type=Date&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=rttss-sahil/project-acritarch&type=Date" />
+    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=rttss-sahil/project-acritarch&type=Date" />
+  </picture>
+</a>
+
+## Contributors & Activity
+
+<a href="https://github.com/rttss-sahil/project-acritarch/graphs/contributors">
+  <img alt="Contributors" src="https://contrib.rocks/image?repo=rttss-sahil/project-acritarch" />
+</a>
+
+- [Pulse & Summary](https://github.com/rttss-sahil/project-acritarch/pulse) · [Commit Activity](https://github.com/rttss-sahil/project-acritarch/graphs/commit-activity) · [Contributors Graph](https://github.com/rttss-sahil/project-acritarch/graphs/contributors) · [Network Graph](https://github.com/rttss-sahil/project-acritarch/network) · [Issues](https://github.com/rttss-sahil/project-acritarch/issues) · [Pull Requests](https://github.com/rttss-sahil/project-acritarch/pulls)
+
+<!-- github-insights:end -->
